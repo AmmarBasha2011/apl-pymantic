@@ -2,7 +2,7 @@
   "name": "pymantic",
   "package": "pymantic",
   "version": "1.0.0",
-  "title": "مكتبة pymantic — مكتبة pymantic للغة APL للغة APL",
+  "title": "مكتبة pymantic للغة APL",
   "description": "مكتبة pymantic للغة APL. كلمات عربية للغة APL تلف حزمة pymantic.",
   "entry": "pymantic_funcs.py",
   "license": "PSF-2.0",
