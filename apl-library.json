@@ -1,20 +1,20 @@
 {
-  "name": "pymantic",
-  "package": "pymantic",
-  "version": "1.0.0",
-  "title": "مكتبة pymantic للغة APL",
-  "description": "مكتبة pymantic للغة APL. كلمات عربية للغة APL تلف حزمة pymantic.",
-  "entry": "pymantic_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pymantic"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pymantic"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pymantic"
+ "name": "pymantic",
+ "package": "pymantic",
+ "version": "1.0.0",
+ "title": "مكتبة pymantic للغة APL",
+ "description": "معالجة بيانات الويب الدلالي بأسماء عربية: المحلّلات وJSON-LD.",
+ "entry": "pymantic_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pymantic"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pymantic"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pymantic"
 }
